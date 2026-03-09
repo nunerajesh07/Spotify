@@ -1,0 +1,89 @@
+/* SIDEBAR MAIN */
+
+.sidebar {
+    width: 90px;
+    background-color: #000000;
+    min-height: 100vh;
+
+    padding: 30px 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+
+/* LOGO CONTAINER */
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    cursor: pointer;
+}
+
+
+/* LOGO */
+
+.logo {
+    width: 48px;
+}
+
+
+/* LOGOUT BUTTON */
+
+.logout-button {
+    background-color: transparent;
+    border: none;
+
+    color: #a7a7a7;
+    cursor: pointer;
+
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 6px;
+
+    transition: color 0.2s;
+}
+
+
+/* LOGOUT HOVER */
+
+.logout-button:hover {
+    color: #ffffff;
+}
+
+
+/* LOGOUT ICON */
+
+.logout-button::before {
+    content: "";
+
+    width: 22px;
+    height: 22px;
+
+    display: block;
+
+    background-image: url("https://assets.ccbp.in/frontend/react-js/spotify-remix-logout-icon.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+/* ICON HOVER */
+
+.logout-button:hover::before {
+    filter: brightness(2);
+}

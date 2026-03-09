@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #000000;
+}
+
+.form-container {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+    background-color: #121212;
+    padding: 48px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.logo-image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.logo-container h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.login-input {
+    background-color: transparent;
+    border: 1px solid #727272;
+    border-radius: 4px;
+    padding: 14px;
+    color: white;
+    font-size: 16px;
+    transition: all 0.2s ease-in-out;
+}
+
+.login-input:hover {
+    border-color: #ffffff;
+}
+
+.login-input:focus {
+    outline: none;
+    border-color: #ffffff;
+    box-shadow: inset 0 0 0 1px #ffffff;
+}
+
+.login-input::placeholder {
+    color: #a7a7a7;
+}
+
+.login-button {
+    background-color: #1db954;
+    color: #000000;
+    border: none;
+    border-radius: 50px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 16px;
+    transition: transform 0.1s ease-in-out, background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1ed760;
+    transform: scale(1.04);
+}
+
+.login-button:active {
+    transform: scale(1);
+    background-color: #169c46;
+}

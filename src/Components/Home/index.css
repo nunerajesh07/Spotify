@@ -1,0 +1,85 @@
+/* Main layout */
+.home-layout {
+    display: flex;
+    background: #121212;
+    min-height: 100vh;
+}
+
+/* Right content */
+.home-content {
+    margin-left: 90px;
+    flex: 1;
+    padding: 30px 40px;
+    overflow-y: auto;
+}
+
+/* Section container */
+.section-container {
+    margin-bottom: 40px;
+}
+
+/* Section title */
+.section-title {
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Grid layout for cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+/* Playlist / Category / Album card */
+.card-item {
+    background: #181818;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.card-item:hover {
+    background: #282828;
+}
+
+/* Image */
+.card-image {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* Title */
+.card-title {
+    color: white;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Subtitle */
+.card-subtitle {
+    color: #b3b3b3;
+    font-size: 12px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+
+    .home-layout {
+        flex-direction: column;
+    }
+
+    .home-content {
+        padding: 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}

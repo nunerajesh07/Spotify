@@ -1,0 +1,22 @@
+.category-item {
+    cursor: pointer;
+}
+
+
+.category-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+.category-name {
+    color: white;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+.category-item:hover {
+    transform: scale(1.05);
+    transition: 0.2s;
+}

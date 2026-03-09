@@ -1,0 +1,50 @@
+.album-page {
+    display: flex;
+    background: #121212;
+    min-height: 100vh;
+}
+
+.album-content {
+    margin-left: 90px;
+    padding: 30px;
+    width: 100%;
+}
+
+
+/* ALBUM HEADER */
+
+.album-page .album-header {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.album-page .album-image {
+    height: 200px;
+    width: 200px;
+    border-radius: 8px;
+}
+
+
+/* TRACK LIST */
+
+.album-page .track-list {
+    list-style: none;
+    padding: 0;
+}
+
+.album-page .track-row {
+    display: grid;
+
+    grid-template-columns: 50px 3fr 1fr;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid #222;
+
+    color: white;
+}
+
+.album-page .track-row:hover {
+    background: #2a2a2a;
+}
